@@ -1,6 +1,8 @@
 import cv2
 import numpy as np
 
+import utils.transport
+import utils.session
 def add_license_plate_annotation(image_path, output_path):
     # Read the image
     img = cv2.imread(image_path)
